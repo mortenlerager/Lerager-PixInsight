@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+   <title>PixInsight Reference Documentation | OpenEXR Linear Import and Export</title>
+   <meta name="keywords" content="OpenEXR, linear, floating point" />
+   <meta name="author" content="Morten Lerager" />
+   <meta name="description" content="Linear OpenEXR image transfer." />
+   <meta name="robots" content="INDEX,FOLLOW" />
+   
+   <meta name="pidoc-document-class" content="PIScriptDoc" />
+   
+   
+   
+   
+   
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+body { font: 16px/1.65 Arial, sans-serif; color: #333; background: #fff; max-width: 880px; margin: 45px auto; padding: 0 24px; }
+h1 { font-size: 30px; line-height: 1.25; color: #30343a; }
+h3 { font-size: 21px; border-bottom: 1px solid #d5d8dc; padding-bottom: 6px; margin-top: 32px; }
+a { color: #2468a2; } #authors, #copyright { color: #666; font-size: 14px; }
+#brief { font-size: 18px; } #toc ul { list-style: none; padding-left: 0; } .separator { border: 0; border-top: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<nav><a href="./">Lerager PixInsight Scripts</a></nav>
+
+
+<h1>OpenEXR Linear Import and Export</h1>
+<div id="authors"><p>By Morten Lerager</p></div><hr class="separator"/>
+<div id="brief"><p>Linear 32-bit floating-point OpenEXR image transfer.</p></div>
+<h3 class="pidoc_sectionTitle" id="__toc__">Contents</h3><div id="toc"><ul><li class="pidoc_tocItem"><a href="#__Description__">1&emsp;Description</a></li><li class="pidoc_tocItem"><a href="#__Export__">2&emsp;Export</a></li><li class="pidoc_tocItem"><a href="#__Import__">3&emsp;Import</a></li><li class="pidoc_tocItem"><a href="#__File_dialogs__">4&emsp;File dialogs</a></li><li class="pidoc_tocItem"><a href="#__Limitations__">5&emsp;Limitations</a></li></ul></div><div id="__contents__"><div class="pidoc_section" id="__Description__"><h3 class="pidoc_sectionTitle">1&emsp;Description</h3><p>OpenEXR Linear Import and Export provide direct transfer of 32-bit floating-point image data to and from PixInsight using the OpenEXR file format. Both scripts support RGB and grayscale images with lossless ZIP compression, without applying stretching, gamma correction or color profile transformations. No external libraries or applications are required.</p></div><div class="pidoc_section" id="__Export__"><h3 class="pidoc_sectionTitle">2&emsp;Export</h3><p>Select an active image and run Script &gt; Lerager &gt; OpenEXR Linear Export. Choose the destination EXR file. All supported PixInsight sample formats are converted to 32-bit FLOAT during export without modifying the source image. Conversion from 32-bit integer or 64-bit floating point may lose precision. ZIP compression is lossless with respect to the exported FLOAT samples.</p></div><div class="pidoc_section" id="__Import__"><h3 class="pidoc_sectionTitle">3&emsp;Import</h3><p>Run Script &gt; Lerager &gt; OpenEXR Linear Import and select an EXR file. A new 32-bit floating-point image is created. A Y channel or identical RGB channels are imported as grayscale. Alpha is ignored. No automatic screen transfer function is applied.</p></div><div class="pidoc_section" id="__File_dialogs__"><h3 class="pidoc_sectionTitle">4&emsp;File dialogs</h3><p>The active image file location is used when available. Otherwise the last used directory is preferred. Export proposes a filename with the .exr extension.</p></div><div class="pidoc_section" id="__Limitations__"><h3 class="pidoc_sectionTitle">5&emsp;Limitations</h3><p>Import supports single-part scanline OpenEXR files with full-resolution FLOAT channels and NONE, ZIPS or ZIP compression. HALF and UINT samples, tiled, deep and multipart files are not supported. The scripts transfer image samples, not astronomical metadata or color profiles. They do not verify whether the source image is linear. Tested with PixInsight 1.9.6 on Windows; macOS and Linux have not been tested.</p></div><hr class="separator"/><div id="copyright"><p>Copyright &copy; 2026, Morten Lerager</p></div></div></body></html>
