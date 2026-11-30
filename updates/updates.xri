@@ -16,10 +16,10 @@
             <p>Installs Subframe Review 0.27 with native PixInsight reference documentation.</p>
          </description>
       </package>
-      <package fileName="Lerager-OpenEXR-Linear-20261130.zip" sha1="e8a7add6f27ab732f0abf534eedba3fdfbe754de" type="script" releaseDate="20261130">
+      <package fileName="Lerager-OpenEXR-Linear-20261130-docfix.zip" sha1="c5ca97671ed0b94450dc5092a1e4cc9a7ccd11c9" type="script" releaseDate="20261130">
          <title>OpenEXR Linear Import 0.1.6 / Export 0.1.4</title>
          <description>
-            <p>Installs OpenEXR Linear Import and Export with English reference documentation.</p>
+            <p>Installs OpenEXR Linear Import and Export with corrected reference documentation paths.</p>
          </description>
       </package>
    </platform>
