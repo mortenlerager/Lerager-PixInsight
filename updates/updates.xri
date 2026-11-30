@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <xri version="1.0">
    <description>
-      <p>PixInsight scripts by Morten Lerager: AstroClean and AlignRGB Preview.</p>
+      <p>PixInsight scripts by Morten Lerager: AstroClean, AlignRGB Preview, SubframeReview and OpenEXR Linear Import and Export.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.6:2.99.99">
       <package fileName="Lerager-Scripts-20261126-v287.zip" sha1="15b93aaf96bad2db402949cc32ed9ec95c7bd70e" type="script" releaseDate="20261126">
@@ -16,5 +16,11 @@
             <p>Installs Subframe Review 0.27 with native PixInsight reference documentation.</p>
          </description>
       </package>
-</platform>
+      <package fileName="Lerager-OpenEXR-Linear-20261130.zip" sha1="e8a7add6f27ab732f0abf534eedba3fdfbe754de" type="script" releaseDate="20261130">
+         <title>OpenEXR Linear Import 0.1.6 / Export 0.1.4</title>
+         <description>
+            <p>Installs OpenEXR Linear Import and Export with English reference documentation.</p>
+         </description>
+      </package>
+   </platform>
 </xri>
