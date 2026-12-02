@@ -4,19 +4,19 @@
       <p>PixInsight scripts by Morten Lerager: AstroClean, AlignRGB Preview, SubframeReview and OpenEXR Linear Import and Export.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.6:2.99.99">
-      <package fileName="Lerager-Scripts-20261126-v287.zip" sha1="15b93aaf96bad2db402949cc32ed9ec95c7bd70e" type="script" releaseDate="20261126">
+      <package fileName="Lerager-Scripts-20261126-v287-permissions-20261202.zip" sha1="725d0d43da88323087da29f7fbcfbf7689f23645" type="script" releaseDate="20261202">
          <title>Lerager Scripts - AstroClean 2.8.7 / AlignRGB Preview 0.3</title>
          <description>
             <p>Installs AstroClean 2.8.7 with English documentation and TPS Local Remove, and AlignRGB Preview 0.3 under Script &gt; Lerager.</p>
          </description>
       </package>
-      <package fileName="Lerager-SubframeReview-0.27-update.zip" sha1="ed731b3603f58c5749a1e20426ac846268c6f800" type="script" releaseDate="20261128">
+      <package fileName="Lerager-SubframeReview-0.27-update-permissions-20261202.zip" sha1="f8e26be7af4be3a9004882037cb8081c0b527f1a" type="script" releaseDate="20261202">
          <title>Subframe Review 0.27</title>
          <description>
             <p>Installs Subframe Review 0.27 with native PixInsight reference documentation.</p>
          </description>
       </package>
-      <package fileName="Lerager-OpenEXR-Linear-20261130-docfix.zip" sha1="c5ca97671ed0b94450dc5092a1e4cc9a7ccd11c9" type="script" releaseDate="20261130">
+      <package fileName="Lerager-OpenEXR-Linear-20261130-docfix-permissions-20261202.zip" sha1="ac4ae3976bca60a921a83dcaede93967cca5e6c1" type="script" releaseDate="20261202">
          <title>OpenEXR Linear Import 0.1.6 / Export 0.1.4</title>
          <description>
             <p>Installs OpenEXR Linear Import and Export with corrected reference documentation paths.</p>
