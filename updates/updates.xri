@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <xri version="1.0">
    <description>
-      <p>PixInsight scripts by Morten Lerager: AstroClean, AlignRGB Preview, SubframeReview and OpenEXR Linear Import and Export.</p>
+      <p>PixInsight scripts by Morten Lerager: AstroClean, AlignRGB Preview, SubframeReview, Gaia Spectrum and OpenEXR Linear Import and Export.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.6:2.99.99">
       <package fileName="Lerager-Scripts-20261126-v287-permissions-20261202.zip" sha1="725d0d43da88323087da29f7fbcfbf7689f23645" type="script" releaseDate="20261202">
@@ -20,6 +20,12 @@
          <title>OpenEXR Linear Import 0.1.6 / Export 0.1.4</title>
          <description>
             <p>Installs OpenEXR Linear Import and Export with corrected reference documentation paths.</p>
+         </description>
+      </package>
+      <package fileName="GaiaSpectrum_v1.8_with_help.zip" sha1="5fdbd2facbaef8dc35b30c9a44fa17b17c95b79e" type="script" releaseDate="20261215">
+         <title>Gaia Spectrum 1.8</title>
+         <description>
+            <p>Displays the Gaia catalog spectrum of a star selected in a small Preview on a plate-solved image. Requires a local Gaia SP database. Includes optional SIMBAD identification and English reference documentation under Script &gt; Lerager.</p>
          </description>
       </package>
    </platform>
