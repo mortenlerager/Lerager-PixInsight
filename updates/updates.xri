@@ -22,10 +22,10 @@
             <p>Installs OpenEXR Linear Import and Export with corrected reference documentation paths.</p>
          </description>
       </package>
-      <package fileName="GaiaSpectrum_v1.8_with_help.zip" sha1="5fdbd2facbaef8dc35b30c9a44fa17b17c95b79e" type="script" releaseDate="20261215">
-         <title>Gaia Spectrum 1.8</title>
+      <package fileName="GaiaSpectrum_v1.9_with_help.zip" sha1="818429999ee8e5b53077fa1291efc4500b0352cf" type="script" releaseDate="20261215112708">
+         <title>Gaia Spectrum 1.9</title>
          <description>
-            <p>Displays the Gaia catalog spectrum of a star selected in a small Preview on a plate-solved image. Requires a local Gaia SP database. Includes optional SIMBAD identification and English reference documentation under Script &gt; Lerager.</p>
+            <p>Adds a documentation button beside Close. Displays the Gaia catalog spectrum of a star selected in a small Preview on a plate-solved image. Requires a local Gaia SP database. Includes optional SIMBAD identification and English reference documentation under Script &gt; Lerager.</p>
          </description>
       </package>
    </platform>
